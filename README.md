@@ -6,8 +6,8 @@
 
 🌌 *“Seperti bintang di angkasa dan ombak di lautan — terus bergerak, terus bersinar.”* 🌊
 
-Pembuat website & konten kreator dari **Indonesia** 🇮🇩
-Saya membangun alat-alat web yang simpel dan gratis dipakai, dan mengelola channel YouTube berisi lofi & doa harian.
+Pembuat website dari **Indonesia** 🇮🇩
+Saya membangun alat-alat web yang simpel dan gratis dipakai siapa saja.
 
 ⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐
 
