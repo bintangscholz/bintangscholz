@@ -1,27 +1,59 @@
-# Halo, saya Bintang Scholz 👋
+<div align="center">
 
-Pembuat website & konten kreator dari Indonesia. Saya membangun alat-alat web yang simpel dan gratis dipakai, dan mengelola channel YouTube berisi lofi dan doa harian.
+<img src="https://raw.githubusercontent.com/bintangscholz/bintangscholz/main/assets/banner.jpg" alt="Bintang Scholz — angkasa & laut" width="100%"/>
+
+# ✨ Halo, saya Bintang Scholz ✨
+
+🌌 *“Seperti bintang di angkasa dan ombak di lautan — terus bergerak, terus bersinar.”* 🌊
+
+Pembuat website & konten kreator dari **Indonesia** 🇮🇩
+Saya membangun alat-alat web yang simpel dan gratis dipakai, dan mengelola channel YouTube berisi lofi & doa harian.
+
+⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐
+
+</div>
 
 ## 🚀 Proyek Saya
 
-### [LokerKu](https://bintangscholz.github.io/lokerku/)
-Website lowongan kerja Bahasa Indonesia. Lowongan remote asli ter-update otomatis dari 4 API publik (Remotive, Jobicy, RemoteOK, Arbeitnow), lengkap dengan Misi Karier berpoin.
-→ **[Buka websitenya](https://bintangscholz.github.io/lokerku/)** · [Repository](https://github.com/bintangscholz/lokerku)
+### 💼 [LokerKu](https://bintangscholz.github.io/lokerku/)
+Website lowongan kerja Bahasa Indonesia. Lowongan remote asli ter-update **otomatis dari 4 API publik** (Remotive, Jobicy, RemoteOK, Arbeitnow), lengkap dengan Misi Karier berpoin.
+→ **[🌐 Buka websitenya](https://bintangscholz.github.io/lokerku/)** · [📁 Repository](https://github.com/bintangscholz/lokerku)
 
-### [Auto Clip 9:16](https://bintangscholz.github.io/autoclip/)
-Alat bantu potong video YouTube jadi klip vertikal 9:16 dengan subtitle otomatis — buat Shorts, TikTok, dan Reels. Tempel link, atur durasi & gaya subtitle, klip diproses.
-→ **[Buka websitenya](https://bintangscholz.github.io/autoclip/)** · [Repository](https://github.com/bintangscholz/autoclip)
+### 🎬 [Auto Clip 9:16](https://bintangscholz.github.io/autoclip/)
+Alat bantu potong video YouTube jadi klip vertikal **9:16 + subtitle otomatis** — buat Shorts, TikTok, dan Reels.
+→ **[🌐 Buka websitenya](https://bintangscholz.github.io/autoclip/)** · [📁 Repository](https://github.com/bintangscholz/autoclip)
 
-## 🎬 YouTube
+### 🌊 [Quotes Laut](https://bintangscholz.github.io/quotes/)
+Website quotes otomatis dari API publik, bertema laut biru & putih. Quotes baru setiap dibuka.
+→ **[🌐 Buka websitenya](https://bintangscholz.github.io/quotes/)** · [📁 Repository](https://github.com/bintangscholz/quotes)
 
-**[Bintang Scholz (@BintangScholz)](https://www.youtube.com/@BintangScholz)** — lofi 1 jam tiap hari jam 17.00 WIB, dan Shorts doa-doa harian.
+<div align="center">⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐</div>
+
+## 🎧 YouTube
+
+**[Bintang Scholz (@BintangScholz)](https://www.youtube.com/@BintangScholz)** — 🎵 lofi 1 jam tiap hari jam 17.00 WIB, dan Shorts doa-doa harian 🤲
+
+## 📊 Statistik GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bintangscholz&show_icons=true&theme=ocean_dark" alt="Statistik GitHub Bintang Scholz" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bintangscholz&layout=compact&theme=ocean_dark" alt="Bahasa teratas" height="165"/>
+
+</div>
 
 ## 🌱 Lagi saya pelajari
 
-- Bikin website yang bermanfaat dan bisa diakses gratis
-- Otomasi konten video pendek
-- Peluang usaha & teknologi baru
+- 🌐 Bikin website bermanfaat yang bisa diakses gratis
+- 🎞️ Otomasi konten video pendek
+- 💡 Peluang usaha & teknologi baru
 
----
+<div align="center">
 
-*Semua website di atas gratis dan bisa dibuka siapa saja. Selamat mencoba!*
+⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5ed7,50:2f7fe0,100:7ec8f7&height=110&section=footer" width="100%"/>
+
+*Semua website di atas gratis dan bisa dibuka siapa saja. Selamat mencoba!* 🌊✨
+
+</div>
