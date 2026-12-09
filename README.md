@@ -29,10 +29,6 @@ Website quotes otomatis dari API publik, bertema laut biru & putih. Quotes baru 
 
 <div align="center">⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐</div>
 
-## 🎧 YouTube
-
-**[Bintang Scholz (@BintangScholz)](https://www.youtube.com/@BintangScholz)** — 🎵 lofi 1 jam tiap hari jam 17.00 WIB, dan Shorts doa-doa harian 🤲
-
 ## 📊 Statistik GitHub
 
 <div align="center">
