@@ -29,6 +29,17 @@ Website quotes otomatis dari API publik, bertema laut biru & putih. Quotes baru 
 
 <div align="center">⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐</div>
 
+## ✍️ Blog Saya
+
+### 💌 [Smart Love](https://pintarbintang.blogspot.com/)
+Blog kumpulan artikel pendek seputar kisah romantis, nasehat, dan pengetahuan tentang dunia percintaan. Sudah 61 artikel terbit.
+→ **[🌐 Buka blognya](https://pintarbintang.blogspot.com/)**
+
+Blog saya yang lain:
+- 🌊 [Blue Sea](https://arsipbintang.blogspot.com/) — arsip tulisan Bintang
+- 📱 [Pintar Gadget](https://pintargadgetku.blogspot.com/) — seputar gadget
+- 🎌 [Samehadaku](https://samehadaku2026.blogspot.com/) — seputar anime
+
 ## 📊 Statistik GitHub
 
 <div align="center">
