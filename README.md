@@ -27,6 +27,10 @@ Alat bantu potong video YouTube jadi klip vertikal **9:16 + subtitle otomatis** 
 Website quotes otomatis dari API publik, bertema laut biru & putih. Quotes baru setiap dibuka.
 → **[🌐 Buka websitenya](https://bintangscholz.github.io/quotes/)** · [📁 Repository](https://github.com/bintangscholz/quotes)
 
+### 🐠 [Little Fish – Ocean Survival](https://bintangscholz.github.io/little-fish/)
+Game survival ikan 2D yang bisa dimainkan langsung di browser: makan ikan yang lebih kecil buat tumbuh besar, hindari predator, kumpulkan koin & gelembung. Ada bebek, itik, hiu, dan karakter baru di setiap level.
+→ **[🎮 Main gamenya](https://bintangscholz.github.io/little-fish/)** · [📁 Repository](https://github.com/bintangscholz/little-fish)
+
 <div align="center">⭐ ✦ 🌙 ✦ ⭐ ✦ 🌊 ✦ ⭐ ✦ 🌙 ✦ ⭐</div>
 
 ## ✍️ Blog Saya
