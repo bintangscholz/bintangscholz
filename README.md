@@ -39,6 +39,10 @@ Game survival ikan 2D yang bisa dimainkan langsung di browser: makan ikan yang l
 Blog kumpulan artikel pendek seputar kisah romantis, nasehat, dan pengetahuan tentang dunia percintaan. Sudah 61 artikel terbit.
 → **[🌐 Buka blognya](https://pintarbintang.blogspot.com/)**
 
+### 🛠️ [AlatOnline](https://alatonline-id.blogspot.com/)
+Portal 40 tools online gratis: kompres gambar, gabung dan pisah PDF, generator QR, kalkulator, dan banyak lagi. Semua diproses lokal di browser, tanpa unggah ke server.
+→ **[🌐 Buka websitenya](https://alatonline-id.blogspot.com/)**
+
 ## 📊 Statistik GitHub
 
 <div align="center">
