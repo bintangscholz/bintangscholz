@@ -67,3 +67,9 @@ Portal 40 tools online gratis: kompres gambar, gabung dan pisah PDF, generator Q
 *Semua website di atas gratis dan bisa dibuka siapa saja. Selamat mencoba!* 🌊✨
 
 </div>
+
+## 💼 Jasa Freelance
+
+Saya menerima jasa pembuatan website sederhana, ketik ulang dokumen ke Word, data entry, dan hapus background foto.
+
+Hubungi saya di Freelancer: [freelancer.com/u/bintangscholz](https://www.freelancer.com/u/bintangscholz)
