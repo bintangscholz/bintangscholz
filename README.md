@@ -32,5 +32,6 @@
 <p align="center">
   🌐 <a href="https://bintangscholz.github.io/">bintangscholz.github.io</a> &nbsp;·&nbsp;
   💼 <a href="https://www.freelancer.com/u/bintangscholz">Freelancer</a> &nbsp;·&nbsp;
-  📝 <a href="https://pintarbintang.blogspot.com/">Smart Love</a>
+  📝 <a href="https://pintarbintang.blogspot.com/">Smart Love</a> &nbsp;·&nbsp;
+  📷 <a href="https://www.instagram.com/bintang_scholz/">Instagram</a>
 </p>
